@@ -1,0 +1,8 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.format.enabled": true,
+    "[java]": {
+        "editor.defaultFormatter": "google.google-java-format",
+        "editor.formatOnSave": true
+    }
+}
